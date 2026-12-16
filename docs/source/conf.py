@@ -9,11 +9,11 @@ import os
 # -- Project information -----------------------------------------------------
 
 project = 'Les Fruits Défendus'
-copyright = '2025, Les Fruits Défendus'
+copyright = '2027, Les Fruits Défendus'
 author = 'Les Fruits Défendus'
 
 # The full version, including alpha/beta/rc tags
-release = '2025'
+release = '2027'
 
 
 # -- General configuration ---------------------------------------------------

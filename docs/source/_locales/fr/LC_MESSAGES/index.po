@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2022, Les Fruits Défendus
+# Copyright (C) 2027, Les Fruits Défendus
 # This file is distributed under the same license as the Guides package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
 #
