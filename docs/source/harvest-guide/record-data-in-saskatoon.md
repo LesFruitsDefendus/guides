@@ -12,7 +12,7 @@ If after reviewing this guide, you have any questions about entering data into S
 
 To begin entering information about the type and quantity of fruit harvested, distributed and donated:
 
-1. Log in to Saskatoon at [http://saskatoon.lesfruitsdefendus.org/](http://saskatoon.lesfruitsdefendus.org/)
+1. Log in to Saskatoon at [https://montreal.lesfruitsdefendus.org/](https://montreal.lesfruitsdefendus.org/)
 2. Open the corresponding Harvest page for your harvest, either: a.) via the Calendar; b.) by entering the harvest ID# in the search field; or c.) by locating it in the list of harvests on the Harvests page. For more info on logging in to Saskatoon and locating the Harvest page for your harvest, please consult the Pre-Pick guide.
 3. Scroll down to the section near the bottom of the Harvest page called "Distribution of fruit". Click on the "+" button at the upper right of this section ({ref}`Fig 03 <fig-03>`). 
    

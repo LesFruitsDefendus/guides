@@ -86,7 +86,7 @@ HEADER_HTML = f"""
     <span id="fr-banner" style="display:none;">Guides des Fruits Défendus</span>
     <span id="en-banner" style="display:none;">Les Fruits Défendus' Guides</span>
     |
-    <a href="https://saskatoon.lesfruitsdefendus.org/">Saskatoon</a>
+    <a href="https://montreal.lesfruitsdefendus.org/">Saskatoon</a>
     |
     <a id="en-docs-link" href="/en/latest/" style="display:none;">English</a>
     <a id="fr-docs-link" href="/fr/latest/" style="display:none;">Français</a>

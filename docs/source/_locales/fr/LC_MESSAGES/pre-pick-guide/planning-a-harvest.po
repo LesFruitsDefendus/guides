@@ -47,8 +47,8 @@ msgid "Accessing Saskatoon"
 msgstr "Avoir accès à Saskatoon"
 
 #: ../../docs/source/pre-pick-guide/planning-a-harvest.md:16
-msgid "Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [saskatoon.lesfruitsdefendus.org](https://saskatoon.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar."
-msgstr "Saskatoon est le système de gestion de récoltes que nous avons développé pour coordonner les cueillettes. Pour y accéder, allez à: [saskatoon.lesfruitsdefendus.org](https://saskatoon.lesfruitsdefendus.org). Les chef.fe.s de cueillettes ont besoin d’un nom d’utilisateur et d’un mot de passe pour avoir accès à notre base de données. Seules certaines composantes dont calendrier sont accessibles publiquement."
+msgid "Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [saskatoon.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar."
+msgstr "Saskatoon est le système de gestion de récoltes que nous avons développé pour coordonner les cueillettes. Pour y accéder, allez à: [saskatoon.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org). Les chef.fe.s de cueillettes ont besoin d’un nom d’utilisateur et d’un mot de passe pour avoir accès à notre base de données. Seules certaines composantes dont calendrier sont accessibles publiquement."
 
 #: ../../docs/source/pre-pick-guide/planning-a-harvest.md:18
 msgid "If you need a username or password, contact your fruit buddy or someone from the collective's core (at [info@lesfruitsdefendus.org](mailto:info@lesfruitsdefendus.org)) to have one created for you."
@@ -344,8 +344,8 @@ msgid "During the harvest season, our list of beneficiary organizations will be 
 msgstr "Pendant la saison des récoltes, notre liste des organismes bénéficiaires sera mise à jour régulièrement. Donc, Annexe A, du guide sera disponible sur Saskatoon, à nos points de stockage et partagés par courriel quand il y a des changements."
 
 #: ../../docs/source/pre-pick-guide/planning-a-harvest.md:279
-msgid "In 2019, we coordinated with some community fridges to expand our donations possibilities. Community fridge are often managed by Facebook groups; you can find the references in the [Beneficiary list](https://saskatoon.lesfruitsdefendus.org/beneficiary/)."
-msgstr "En 2019, nous nous sommes organisés avec des frigos communautaires pour ajouter des possibilités de récipiendaires de dons. Les frigos communautaires sont parfois gérés par des groupes Facebook; vous trouverez les références dans [la liste de nos bénéficiaires](https://saskatoon.lesfruitsdefendus.org/beneficiary/)."
+msgid "In 2019, we coordinated with some community fridges to expand our donations possibilities. Community fridge are often managed by Facebook groups; you can find the references in the [Beneficiary list](https://montreal.lesfruitsdefendus.org/beneficiary/)."
+msgstr "En 2019, nous nous sommes organisés avec des frigos communautaires pour ajouter des possibilités de récipiendaires de dons. Les frigos communautaires sont parfois gérés par des groupes Facebook; vous trouverez les références dans [la liste de nos bénéficiaires](https://montreal.lesfruitsdefendus.org/beneficiary/)."
 
 #: ../../docs/source/pre-pick-guide/planning-a-harvest.md:281
 msgid "Publish the pick and assemble a team."
