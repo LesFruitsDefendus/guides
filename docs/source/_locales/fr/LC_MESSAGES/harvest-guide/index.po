@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2022, Les Fruits Défendus
+# Copyright (C) 2027, Les Fruits Défendus
 # This file is distributed under the same license as the Les Fruits Défendus
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
@@ -34,5 +34,5 @@ msgid ""
 "that your actions reflect the values of the project."
 msgstr ""
 "Les chefs de cueillette incarnent Les Fruits défendus auprès du public, "
-"n’oubliez pas que vos actions comme vos paroles reflètent les valeurs du "
+"n'oubliez pas que vos actions comme vos paroles reflètent les valeurs du "
 "projet."

@@ -49,7 +49,7 @@ During the harvest season, our list of beneficiary organizations will be updated
 
 ---
 
-**Remember: The goal is to ensure that the fruit is enjoyed, valued, and redistributed for free.**
+**Remember: The goal is to ensure that the fruit is enjoyed, valued, and redistributed for free**
 
 Our goal is to collectively build a food system based on **decommodified urban fruit-tree commons:** food that circulates through neighbourhoods according to principles of solidarity, equity, and sharing, rather than market-driven or capitalist logic.
 

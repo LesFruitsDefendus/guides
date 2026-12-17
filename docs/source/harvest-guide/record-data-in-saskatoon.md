@@ -12,7 +12,7 @@ If after reviewing this guide, you have any questions about entering data into S
 
 To begin entering information about the type and quantity of fruit harvested, distributed and donated:
 
-1. Log in to Saskatoon at [http://saskatoon.lesfruitsdefendus.org/](http://saskatoon.lesfruitsdefendus.org/)
+1. Log in to Saskatoon at [https://montreal.lesfruitsdefendus.org/](https://montreal.lesfruitsdefendus.org/)
 2. Open the corresponding Harvest page for your harvest, either: a.) via the Calendar; b.) by entering the harvest ID# in the search field; or c.) by locating it in the list of harvests on the Harvests page. For more info on logging in to Saskatoon and locating the Harvest page for your harvest, please consult the Pre-Pick guide.
 3. Scroll down to the section near the bottom of the Harvest page called "Distribution of fruit". Click on the "+" button at the upper right of this section ({ref}`Fig 03 <fig-03>`). 
    
@@ -87,7 +87,7 @@ To begin entering information about the type and quantity of fruit harvested, di
 11. Be sure to click on the blue "Save" button to save your data in Saskatoon and return to the Harvest page.
 
 Now, for the last step, you are ready to change the status of the Harvest
-12. In the upper-right corner of the Harvest page, click on the yellow-orange button named "Edit Harvest" ({ref}`Fig 08 <fig-08>`).
+12. In the upper-right corner of the Harvest page, click on the blue button named "Edit Harvest" ({ref}`Fig 08 <fig-08>`).
 
    ```{figure} /_static/screens/08_editer_recolte.png
    ---
@@ -142,7 +142,7 @@ If you need to make changes to any other data, such as the number of required pi
    Figure 11: Comment form
    ```
 
-If you have useful information to add or update about the property or the tree/vine itself (information that isn't likely to change too much from one year to the next), you can add it to Saskatoon by opening the Property page, and clicking on the yellow-orange "Edit Property" button. Any comments about the property or the tree/vine may be added in the "Additional information" section. [Refer to Fig. 16. & Fig. 17. in the Pre-Pick guide.]
+If you have useful information to add or update about the property or the tree/vine itself (information that isn't likely to change too much from one year to the next), you can add it to Saskatoon by opening the Property page, and clicking on the blue "Edit Property" button. Any comments about the property or the tree/vine may be added in the "Additional information" section. [Refer to Fig. 16. & Fig. 17. in the Pre-Pick guide.]
 
 <!-- This section is commented until the picture feature is operational -->
 <!-- If you have any photos of the property, we encourage you to upload them to Saskatoon by clicking on the "+ Add an Image" button at the upper left side of the Property page ({ref}`Fig 12 <fig-12>`).

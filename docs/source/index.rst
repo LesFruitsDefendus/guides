@@ -72,7 +72,7 @@ Changes that mostly affect core members
    --
    Saskatoon Harvest System
 
-- The process to register new users has been enhanced such that an "Auth-User" is always created when using this new form: https://saskatoon.lesfruitsdefendus.org/person/create/.
+- The process to register new users has been enhanced such that an "Auth-User" is always created when using this new form: https://montreal.lesfruitsdefendus.org/person/create/.
   You will be asked to select role(s) for this new user. The roles determine the privileges of the user (see https://github.com/LesFruitsDefendus/saskatoon-ng/blob/develop/doc/permissions.org for more infos).
   Then, use the "Register User" button from the community page to create a password for this user.
 
@@ -86,7 +86,7 @@ Changes that mostly affect core members
 More infos on Les Fruits Défendus
 ---------------------------------
 
-- `www.lesfruitsdefendus.org <http://www.lesfruitsdefendus.org>`_ 
+- `www.lesfruitsdefendus.org <https://montreal.lesfruitsdefendus.org/>`_ 
 - `(514) 360-8566 <tel:+15143608566>`_
 - `info@lesfruitsdefendus.org <mailto:info@lesfruitsdefendus.org>`_
 - Santropol Roulant, 111 rue Roy est, Montréal (QC) H2W 1M1

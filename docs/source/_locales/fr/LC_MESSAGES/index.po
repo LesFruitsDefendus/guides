@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2022, Les Fruits Défendus
+# Copyright (C) 2027, Les Fruits Défendus
 # This file is distributed under the same license as the Guides package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
 #
@@ -8,14 +8,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Guides \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 23:46-0400\n"
+"POT-Creation-Date: 2026-12-17 13:44-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../docs/source/index.rst:18
 msgid "Contents:"
@@ -99,8 +99,8 @@ msgstr ""
 msgid ""
 "The process to register new users has been enhanced such that an \"Auth-"
 "User\" is always created when using this new form: "
-"https://saskatoon.lesfruitsdefendus.org/person/create/. You will be asked"
-" to select role(s) for this new user. The roles determine the privileges "
+"https://montreal.lesfruitsdefendus.org/person/create/. You will be asked "
+"to select role(s) for this new user. The roles determine the privileges "
 "of the user (see https://github.com/LesFruitsDefendus/saskatoon-"
 "ng/blob/develop/doc/permissions.org for more infos). Then, use the "
 "\"Register User\" button from the community page to create a password for"
@@ -136,7 +136,7 @@ msgid "More infos on Les Fruits Défendus"
 msgstr ""
 
 #: ../../docs/source/index.rst:89
-msgid "`www.lesfruitsdefendus.org <http://www.lesfruitsdefendus.org>`_"
+msgid "`www.lesfruitsdefendus.org <https://montreal.lesfruitsdefendus.org/>`_"
 msgstr ""
 
 #: ../../docs/source/index.rst:90

@@ -11,7 +11,7 @@ If you'd like to choose from a more comprehensive list of properties in our netw
 
 ## Tree-Owner Sign-Up Form
 
-Before the harvesting season gets started, we ask all tree-owners to use our online form, available at [www.lesfruitsdefendus.org](http://www.lesfruitsdefendus.org), to indicate that they authorize harvesting this season. When a form is submitted, the information updates directly in Saskatoon, and the core creates an orphan harvest for that property. We'll show you how to choose among properties whose owners haven't filled out the form this year.
+Before the harvesting season gets started, we ask all tree-owners to use our online form, available at [www.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org/), to indicate that they authorize harvesting this season. When a form is submitted, the information updates directly in Saskatoon, and the core creates an orphan harvest for that property. We'll show you how to choose among properties whose owners haven't filled out the form this year.
 
 ## The Properties List: Choosing an Eligible Tree/Vine to Harvest
 

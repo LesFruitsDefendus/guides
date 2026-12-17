@@ -3,7 +3,7 @@
 
 We know well that Montreal cyclists do not always follow the Highway Code to the letter, but when pulling a trailer, you should be extremely prudent. Be more than vigilant!
 
-- Plan your route well in advance using bike path maps available to you in our binder or available online [here](http://www.velo.qc.ca/fr/publication.php?id=5112010)
+- Plan your route well in advance using bike path maps available to you in our binder or available online [here](https://www.velo.qc.ca/en/toolkitssss/greater-montreal-bikeway-map/)
 - Remember that you will travel slower with a trailer and remember that turning requires extra attention.
 - Look around you, be visible and predictable
 - Bike upright

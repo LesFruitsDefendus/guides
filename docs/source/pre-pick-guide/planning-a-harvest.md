@@ -13,7 +13,7 @@ If you decide to use the approach explained in Annex D, please bear in mind that
 
 ## Accessing Saskatoon
 
-Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [saskatoon.lesfruitsdefendus.org](https://saskatoon.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar.
+Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [montreal.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar.
 
 If you need a username or password, contact your fruit buddy or someone from the collective's core (at [info@lesfruitsdefendus.org](mailto:info@lesfruitsdefendus.org)) to have one created for you.
 
@@ -276,7 +276,7 @@ You get to choose the organization to which you will donate the fruit (ex: the c
 
 During the harvest season, our list of beneficiary organizations will be updated regularly therefore refer to the most current version either on Saskatoon, printed copies at the equipment points or the emailed versions.
 
-In 2019, we coordinated with some community fridges to expand our donations possibilities. Community fridge are often managed by Facebook groups; you can find the references in the [Beneficiary list](https://saskatoon.lesfruitsdefendus.org/beneficiary/).
+In 2019, we coordinated with some community fridges to expand our donations possibilities. Community fridge are often managed by Facebook groups; you can find the references in the [Beneficiary list](https://montreal.lesfruitsdefendus.org/beneficiary/).
 
 ## Publish the pick and assemble a team.
 

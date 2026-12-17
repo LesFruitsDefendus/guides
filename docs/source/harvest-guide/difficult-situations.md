@@ -12,7 +12,7 @@ In case of emergency involving personal safety during a pick, call 911 immediate
 
 ## In case you must cancel or re-schedule a harvest
 
-If you need to cancel a harvest for any reason, you must advise the volunteer pickers, the owner of the tree and the beneficiary organization as soon as possible. You may consider re- scheduling the harvest rather than cancelling, if this is an option for you, keeping in mind that in this case, you will still need to follow up with the volunteer pickers, the owner of the tree and the beneficiary organization as soon as possible. Contact your fruit buddy if you need support re-scheduling a pick.
+If you need to cancel a harvest for any reason, you must advise the volunteer pickers, the owner of the tree and the beneficiary organization as soon as possible. You may consider rescheduling the harvest rather than cancelling, if this is an option for you, keeping in mind that in this case, you will still need to follow up with the volunteer pickers, the owner of the tree and the beneficiary organization as soon as possible. Contact your fruit buddy if you need support rescheduling a pick.
 
 ## In case of lightning
 
@@ -20,7 +20,7 @@ We do often pick fruit in the rain (although the rain can make the tree's branch
 
 For this reason, it's very important that you remain aware of the weather forecast for your harvest date. That being said, since the weather forecasts in the Montreal area are often quite unpredictable, it can be difficult to judge in advance whether or not to proceed with a pick.
 
-For this reason, unless the forecast calls for a very high probability of thunderstorms during your scheduled harvest time, it may be better just to proceed with the harvest. In this situation, we recommend advising the tree owner and volunteer pickers that you may have to cancel (or re-schedule) the harvest upon very short notice.
+For this reason, unless the forecast calls for a very high probability of thunderstorms during your scheduled harvest time, it may be better just to proceed with the harvest. In this situation, we recommend advising the tree owner and volunteer pickers that you may have to cancel (or reschedule) the harvest upon very short notice.
 
 If, upon arrival at the site, you find that the pick cannot be conducted safely, you can choose to cancel the harvest immediately. However, we ask that you remain on site – under shelter of a building, if possible – until all of the volunteers have arrived or at least 15 minutes after the agreed upon time of harvest.
 

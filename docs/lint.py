@@ -7,6 +7,7 @@ import pathlib
 import itertools
 
 quotes_to_clean = (
+    ("‘", "'"),
     ("’", "'"),
     ("“", '"'),
     ("”", '"'),

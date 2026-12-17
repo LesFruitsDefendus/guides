@@ -40,7 +40,7 @@ Please feel free to modify the script as you like. Just keep in mind, the more i
 
 3. **You**: I want to be sure that the information we have in our system is correct in order to make organizing a harvest easier for you and the volunteers this summer. This should take no more than 10 minutes.
 
-4. **You**: I show that you have (**number and type of trees, vines**) is this correct? 
+4. **You**: It shows that you have (**number and type of trees, vines**) is this correct? 
     - Tree owner: Yes [**skip to next question**]
     - Tree owner: No [**continue below**]
 
@@ -88,7 +88,7 @@ tree/vine is not located within a walled area, and can be accessed by the genera
 
             [**Make sure the box is unchecked and add info in "Additional information" box.**]
 
-12. **You**: Can the tree be harvested in one-go or will it need multiple visits? What I mean is, does the fruit mature all at once or over a series of weeks?
+12. **You**: Can the tree be harvested in one go or will it need multiple visits? What I mean is, does the fruit mature all at once or over a series of weeks?
  
     [**Add info in "Additional information" box.**]
 

@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2022, Les Fruits Défendus
+# Copyright (C) 2027, Les Fruits Défendus
 # This file is distributed under the same license as the Les Fruits Défendus
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
@@ -45,11 +45,11 @@ msgid ""
 msgstr ""
 "Lorsque vous arrivez sur le site de la cueillette, frappez à la porte et "
 "présentez-vous. Il se peut que ce soit prévu que personne ne soit présent, "
-"assurez-vous tout de même d’avoir frappé, par précaution. Si les "
+"assurez-vous tout de même d'avoir frappé, par précaution. Si les "
 "propriétaires sont présent.e.s, vous pouvez aussi demander des sacs de "
 "vidanges ou un composteur/bac brun pour disposer des fruits tombés/"
 "écrasés, des récipients pour leur portion de fruits et une échelle/"
-"escabeau (s’il.s/elle.s en ont un.e)."
+"escabeau (s'il.s/elle.s en ont un.e)."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md:7
 msgid ""
@@ -68,11 +68,11 @@ msgstr "Étapes de préparation:"
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md:11
 msgid "Inspect the pick site for potential hazards during the pick."
-msgstr "Inspectez l’endroit pour repérer d’éventuels dangers."
+msgstr "Inspectez l'endroit pour repérer d'éventuels dangers."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md:12
 msgid "Unload the equipment from the bike trailer."
-msgstr "Sortez l’équipement de la remorque."
+msgstr "Sortez l'équipement de la remorque."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md:13
 msgid ""
@@ -97,9 +97,9 @@ msgid ""
 "table for procedures regarding fallen fruit and the corresponding "
 "rationale."
 msgstr ""
-"Par mesure de sécurité et d’hygiène, Les Fruits Défendus ne fait don "
-"d’aucun fruit ayant été en contact avec le sol. Cette règle s’applique "
-"également aux fruits réservés au propriétaire de l’arbre. Le tableau ci-"
+"Par mesure de sécurité et d'hygiène, Les Fruits Défendus ne fait don "
+"d'aucun fruit ayant été en contact avec le sol. Cette règle s'applique "
+"également aux fruits réservés au propriétaire de l'arbre. Le tableau ci-"
 "dessous explique les procédures concernant les fruits tombés et pourquoi "
 "de telles précautions sont nécessaires."
 
@@ -141,12 +141,12 @@ msgstr "Peuvent être infectés par la bactérie E. coli."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
 msgid "**What we do with it:**"
-msgstr "**Ce qu’on en fait:**"
+msgstr "**Ce qu'on en fait:**"
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
 msgid "We compost it if possible, or throw it in the garbage."
 msgstr ""
-"On les composte ou les met dans la poubelle s’il n’y a pas d’option "
+"On les composte ou les met dans la poubelle s'il n'y a pas d'option "
 "compostage."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
@@ -156,7 +156,7 @@ msgid ""
 msgstr ""
 "On les donne aux bénévoles ou on les composte. Les fruits fraîchement "
 "tombés sont bien souvent encore bons, les bénévoles peuvent donc décider "
-"de les rapporter chez eux à condition qu’ils sachent comment les laver "
+"de les rapporter chez eux à condition qu'ils sachent comment les laver "
 "correctement."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
@@ -180,8 +180,8 @@ msgstr "**Peser ou pas peser?**"
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
 msgid "We do not count its weight in the final tally."
 msgstr ""
-"Les fruits perdus ne sont pas pesés, leur poids n’est pas pris en compte "
-"dans le calcul saisonnier de l’ensemble des « fruits cueillis »."
+"Les fruits perdus ne sont pas pesés, leur poids n'est pas pris en compte "
+"dans le calcul saisonnier de l'ensemble des « fruits cueillis »."
 
 #: ../../docs/source/harvest-guide/prepare-for-the-pick.md
 msgid ""
@@ -189,5 +189,5 @@ msgid ""
 "harvest total."
 msgstr ""
 "Si les bénévoles les prennent, les fruits fraichement tombés sont pesés et "
-"leur poids est pris en compte dans le calcul saisonnier de l’ensemble des "
+"leur poids est pris en compte dans le calcul saisonnier de l'ensemble des "
 "« fruits cueillis »."
