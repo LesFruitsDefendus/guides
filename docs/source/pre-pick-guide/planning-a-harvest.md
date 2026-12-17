@@ -13,7 +13,7 @@ If you decide to use the approach explained in Annex D, please bear in mind that
 
 ## Accessing Saskatoon
 
-Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [saskatoon.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar.
+Saskatoon is the online database that we developed to coordinate picks. To access Saskatoon, please go to [montreal.lesfruitsdefendus.org](https://montreal.lesfruitsdefendus.org). Pick-leaders need a user name and password to log in to this database. Only certain components of the database are accessible to the general public, i.e. the pick calendar.
 
 If you need a username or password, contact your fruit buddy or someone from the collective's core (at [info@lesfruitsdefendus.org](mailto:info@lesfruitsdefendus.org)) to have one created for you.
 

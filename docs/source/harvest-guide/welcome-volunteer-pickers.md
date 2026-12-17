@@ -12,7 +12,7 @@ If volunteers who arrive early or on time are impatient to get started, ask them
 
 Take note of any no-show volunteers; this information needs to be recorded in the database.
 
-Once all the volunteer pickers have arrived, and before your start the pick, you must convey the following important information to them:
+Once all the volunteer pickers have arrived, and before you start the pick, you must convey the following important information to them:
 
 - "Thank you all for being here to save fruit with Les Fruits Défendus today!"
 - "We will begin by cleaning up all the "lost fruit" that's already on the ground (fruit that fell before we arrived) and then surveying the pick area to make sure it is safe for us to work. We won't begin the pick until the area is clean and safe."
