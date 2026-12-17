@@ -39,22 +39,22 @@ msgid ""
 msgstr ""
 "La plupart des fruits poussent chaque année sur le même endroit de la "
 "branche (la coursonne ou l'éperon, ou « spur » en anglais; voir Fig 1). "
-"Si vous abîmez la coursonne, vous risquez d’anéantir les récoltes "
+"Si vous abîmez la coursonne, vous risquez d'anéantir les récoltes "
 "futures. Par ailleurs, la manière de cueillir les fruits peut influencer "
 "leur conservation une fois entreposés. Vous avez moins de chances "
-"d’endommager l’arbre lorsque vous cueillez les fruits au moment opportun "
-"(c’est vrai pour tous les fruits). Suivez les conseils généraux suivants "
-"pour garantir la protection de l’arbre et de ses fruits :"
+"d'endommager l'arbre lorsque vous cueillez les fruits au moment opportun "
+"(c'est vrai pour tous les fruits). Suivez les conseils généraux suivants "
+"pour garantir la protection de l'arbre et de ses fruits :"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:9
 msgid "**Fig 1**  (TODO : INSERT PHOTO of spur and stem)"
-msgstr "**Fig 1** (TODO : INSERT PHOTO d’éperon et de tige)"
+msgstr "**Fig 1** (TODO : INSERT PHOTO d'éperon et de tige)"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:10
 msgid "Fruit should be picked with the stem, but without the spur."
 msgstr ""
 "Le fruit doit être cueilli avec la tige (« stem »), mais sans la "
-"coursonne ou l’éperon (« spur »)."
+"coursonne ou l'éperon (« spur »)."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:11
 msgid "Never cut the stem of the fruit."
@@ -71,14 +71,14 @@ msgstr ""
 "soulever ou de le tourner pour faire détacher le fruit de la branche. "
 "Quand le fruit est prêt, une rupture naturelle se produit au niveau de la"
 " zone d'abscission – la région spécialisée entre le fruit et la branche "
-"qui permet à l’arbre de se séparer de ses fruits."
+"qui permet à l'arbre de se séparer de ses fruits."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:13
 msgid ""
 "Do not do anything which damages the bark of the tree. It is its "
 "circulatory system!"
 msgstr ""
-"Ne faites rien qui abîme l’écorce de l’arbre. C’est son système "
+"Ne faites rien qui abîme l'écorce de l'arbre. C'est son système "
 "vasculaire !"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:14
@@ -96,12 +96,12 @@ msgid ""
 "Avoid cutting, damaging, or removing branches, especially in summer. Even"
 " if the owner asks you to do so, be aware that this is harmful to the "
 "tree at this time of year because it can invite disease. Pruning must be "
-"done at the right point in the tree’s growth cycle."
+"done at the right point in the tree's growth cycle."
 msgstr ""
-"Évitez de couper, d’endommager ou d’enlever des branches, surtout en été "
-"! Même si le propriétaire le demande, sachez que c’est mauvais pour "
-"l’arbre à cette période de l’année, car cela favorise les maladies. Il "
-"faut intervenir au bon moment du cycle de croissance de l’arbre."
+"Évitez de couper, d'endommager ou d'enlever des branches, surtout en été "
+"! Même si le propriétaire le demande, sachez que c'est mauvais pour "
+"l'arbre à cette période de l'année, car cela favorise les maladies. Il "
+"faut intervenir au bon moment du cycle de croissance de l'arbre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:16
 msgid ""
@@ -110,7 +110,7 @@ msgid ""
 msgstr ""
 "Quand vous utilisez un seau de cueillette (accrochez-le autour du cou) "
 "pour cueillir les fruits, ne remplissez pas le seau en entier sinon "
-"certains fruits seront écrasés et d’autres risquent de tomber !"
+"certains fruits seront écrasés et d'autres risquent de tomber !"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:17
 msgid ""
@@ -120,11 +120,11 @@ msgid ""
 "order to ensure that there is no risk of spreading bacterial or fungal "
 "infections between the trees in our network."
 msgstr ""
-"Lorsque vous utilisez des outils, quels qu’ils soient, en particulier "
+"Lorsque vous utilisez des outils, quels qu'ils soient, en particulier "
 "ceux qui entrent en contact direct avec les branches, veillez à TOUJOURS "
 "les désinfecter entre chaque récolte (à la fin de la récolte ou avant de "
-"passer à la propriété suivante) afin d’éviter tout risque de propagation "
-"d’infections bactériennes ou fongiques entre les arbres de notre réseau."
+"passer à la propriété suivante) afin d'éviter tout risque de propagation "
+"d'infections bactériennes ou fongiques entre les arbres de notre réseau."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:19
 msgid "Below are some specific harvesting tips for different kinds of fruit:"
@@ -155,7 +155,7 @@ msgid ""
 "In Montréal, the apple and crabapple season generally runs from late "
 "August to October."
 msgstr ""
-"À Montréal, la saison des pommes et des pommettes s’étend généralement de"
+"À Montréal, la saison des pommes et des pommettes s'étend généralement de"
 " la fin août à octobre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:29
@@ -222,12 +222,12 @@ msgstr "Fruits légèrement souples."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:46
 msgid "Fruit remains attached to the tree, but maturity is often uneven."
-msgstr "Bonne tenue sur l’arbre, mais maturité souvent irrégulière."
+msgstr "Bonne tenue sur l'arbre, mais maturité souvent irrégulière."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:48
 #: ../../docs/source/harvest-guide/how-to-harvest.md:120
 msgid "**Leave on the tree:**"
-msgstr "**À laisser sur l’arbre :**"
+msgstr "**À laisser sur l'arbre :**"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:49
 msgid "Very green, hard fruit."
@@ -243,7 +243,7 @@ msgid ""
 " may need to visit a tree several times over one to two weeks as the "
 "fruit matures, so you can harvest at the right time."
 msgstr ""
-"**à retenir :** tous les fruits d’un même arbre ne mûrissent pas toujours"
+"**à retenir :** tous les fruits d'un même arbre ne mûrissent pas toujours"
 " en même temps. Il faut parfois visiter un arbre plusieurs fois pendant "
 "les 1 à 2 semaines de sa période de maturité pour intervenir au bon "
 "moment."
@@ -268,11 +268,11 @@ msgid ""
 "fruit picking tool: position the metal part around the apple, lift "
 "slightly and rotate (see Fig 2). Do not pull down on the fruit."
 msgstr ""
-"Les pommes doivent être cueillies d’un geste de rotation accompagné d’un "
+"Les pommes doivent être cueillies d'un geste de rotation accompagné d'un "
 "léger soulèvement ; idéalement, en appuyant sur la tige avec la pousse "
 "pour assurer que la coursonne ne se déchire pas en même temps que le "
-"fruit se détache. Si le fruit ne se détache pas facilement, c’est qu’il "
-"n’est pas mûr."
+"fruit se détache. Si le fruit ne se détache pas facilement, c'est qu'il "
+"n'est pas mûr."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:59
 #: ../../docs/source/harvest-guide/how-to-harvest.md:132
@@ -291,7 +291,7 @@ msgid ""
 "fall and injure the tree."
 msgstr ""
 "Idéalement, ne pas secouer les branches (risque de chute de fruits "
-"immatures et blessures à l’arbre)."
+"immatures et blessures à l'arbre)."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:62
 msgid "Prioritize accessible, ripe fruit, making several passes if needed."
@@ -307,7 +307,7 @@ msgstr "Utiliser escabeau sécuritaire ou perches de cueillette adaptées"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:66
 msgid "Always secure the area beneath the tree."
-msgstr "Toujours sécuriser la zone sous l’arbre."
+msgstr "Toujours sécuriser la zone sous l'arbre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:68
 #: ../../docs/source/harvest-guide/how-to-harvest.md:141
@@ -384,7 +384,7 @@ msgid ""
 msgstr ""
 "Les pommes et pommettes sont relativement robustes mais sensibles aux "
 "chocs internes. Il ne faut pas traiter les pommes comme des patates : "
-"elles s’abîment très facilement. Il faut donc les déposer doucement et "
+"elles s'abîment très facilement. Il faut donc les déposer doucement et "
 "transvider les bacs avec soin."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:84
@@ -474,7 +474,7 @@ msgid ""
 "can go from unripe to overripe within a few days. Cherries do not ripen "
 "after picking, so they must be harvested when fully ripe."
 msgstr ""
-"La période de récolte est courte et dépend fortement de l’exposition au "
+"La période de récolte est courte et dépend fortement de l'exposition au "
 "soleil. Les fruits peuvent passer de non mûrs à surmûris en quelques "
 "jours. Les cerises ne mûrissent pas après la cueillette : elles doivent "
 "être récoltées pleinement mûres."
@@ -553,18 +553,18 @@ msgid ""
 "from the branch. Do not pull the stem downward. Do not use scissors to "
 "cut the stem."
 msgstr ""
-"À la main : Saisissez le fruit à l’extrémité de la tige. Ensuite soit "
-"tournez ou tirez doucement sur un côté ou vers le haut, jusqu’à ce que le"
-" nœud à l’extrémité de la tige se défasse de la branche. Ne tirez pas la "
-"tige vers le bas. N’utilisez pas de ciseaux pour couper la tige."
+"À la main : Saisissez le fruit à l'extrémité de la tige. Ensuite soit "
+"tournez ou tirez doucement sur un côté ou vers le haut, jusqu'à ce que le"
+" nœud à l'extrémité de la tige se défasse de la branche. Ne tirez pas la "
+"tige vers le bas. N'utilisez pas de ciseaux pour couper la tige."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:133
 msgid ""
 "Keep the stem attached to avoid damaging the flesh and to extend "
 "potential storage life."
 msgstr ""
-"Prendre le fruit avec son pédoncule pour éviter d’abîmer la chair et "
-"prolonger son temps d’entreposage potentiel."
+"Prendre le fruit avec son pédoncule pour éviter d'abîmer la chair et "
+"prolonger son temps d'entreposage potentiel."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:134
 msgid "Avoid pulling on branches, which are fragile."
@@ -621,7 +621,7 @@ msgstr "Fruits très abîmés par les oiseaux"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:155
 msgid "Cherries are fragile and easily crushed."
-msgstr "Les cerises sont fragiles et sensibles à l’écrasement."
+msgstr "Les cerises sont fragiles et sensibles à l'écrasement."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:158
 #: ../../docs/source/harvest-guide/how-to-harvest.md:475
@@ -676,7 +676,7 @@ msgid ""
 "depending on the species, sun exposure, and weather."
 msgstr ""
 "À Montréal, les mûres du mûrier arrivent généralement à maturité entre le"
-" début juillet et la mi-août, selon l’espèce, l’exposition au soleil et "
+" début juillet et la mi-août, selon l'espèce, l'exposition au soleil et "
 "les conditions météorologiques."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:178
@@ -686,7 +686,7 @@ msgid ""
 " per week may be needed during this period to pick fruit at its best."
 msgstr ""
 "Contrairement à plusieurs autres fruits arboricoles, la période de "
-"récolte peut s’échelonner sur plusieurs semaines puisque les fruits d’un "
+"récolte peut s'échelonner sur plusieurs semaines puisque les fruits d'un "
 "même arbre ne mûrissent pas tous simultanément. Plusieurs visites par "
 "semaine durant cette période sont souvent nécessaires pour récolter les "
 "fruits à leur meilleur."
@@ -697,7 +697,7 @@ msgid ""
 "detach easily from their stems. They start to fall as soon as they are "
 "ripe."
 msgstr ""
-"Les mûres sont prêtes à être récoltées lorsqu’elles atteignent leur "
+"Les mûres sont prêtes à être récoltées lorsqu'elles atteignent leur "
 "couleur mature et se détachent facilement de leur pédoncule. Elles "
 "commencent à tomber dès la maturité."
 
@@ -725,7 +725,7 @@ msgstr "Fruits qui se détachent facilement au toucher"
 #: ../../docs/source/harvest-guide/how-to-harvest.md:362
 #: ../../docs/source/harvest-guide/how-to-harvest.md:434
 msgid "**Leave on the tree**"
-msgstr "**À laisser sur l’arbre :**"
+msgstr "**À laisser sur l'arbre :**"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:190
 msgid "Green fruit."
@@ -752,7 +752,7 @@ msgstr ""
 #: ../../docs/source/harvest-guide/how-to-harvest.md:441
 #: ../../docs/source/harvest-guide/how-to-harvest.md:520
 msgid "Species-specific characteristics"
-msgstr "Particularités de l’espèce"
+msgstr "Particularités de l'espèce"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:198
 msgid ""
@@ -778,7 +778,7 @@ msgid ""
 "significant proportion of the crop can therefore end up on the ground "
 "within just a few days, especially after wind or rain."
 msgstr ""
-"Les mûres tombent naturellement dès qu’elles atteignent leur pleine "
+"Les mûres tombent naturellement dès qu'elles atteignent leur pleine "
 "maturité. Une proportion importante de la récolte peut donc se retrouver "
 "au sol en quelques jours seulement, particulièrement après des épisodes "
 "de vent ou de pluie."
@@ -805,7 +805,7 @@ msgid ""
 "Mulberries can be picked by hand when they are within easy reach, but "
 "this method is generally inefficient for tall trees."
 msgstr ""
-"Les mûres peuvent être récoltées à la main lorsqu’elles sont facilement "
+"Les mûres peuvent être récoltées à la main lorsqu'elles sont facilement "
 "accessibles, mais cette méthode est généralement peu efficace pour les "
 "arbres de grande taille."
 
@@ -827,7 +827,7 @@ msgstr ""
 msgid "Move the tarp to another main branch and repeat."
 msgstr ""
 "Déplacer ensuite la bâche vers une autre charpentière et répéter "
-"l’opération."
+"l'opération."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:216
 msgid "Collect the fruit that has fallen onto the tarp."
@@ -880,8 +880,8 @@ msgid ""
 "When harvesting with a tarp, remove leaves, twigs, and other plant debris"
 " before storage."
 msgstr ""
-"Lorsque la récolte est réalisée à l’aide d’une bâche, retirer les "
-"feuilles, brindilles et autres débris végétaux avant l’entreposage"
+"Lorsque la récolte est réalisée à l'aide d'une bâche, retirer les "
+"feuilles, brindilles et autres débris végétaux avant l'entreposage"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:239
 msgid "Mulberries are fragile and do not keep for long after picking."
@@ -903,7 +903,7 @@ msgstr ""
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:244
 msgid "Avoid crushing the fruit under its own weight."
-msgstr "Éviter d’écraser les fruits sous leur propre poids."
+msgstr "Éviter d'écraser les fruits sous leur propre poids."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:245
 msgid "Refrigerate promptly after harvesting."
@@ -979,12 +979,12 @@ msgstr "Prunes"
 #: ../../docs/source/harvest-guide/how-to-harvest.md:271
 msgid ""
 "In Montréal, the plum season is long, generally running from mid-July "
-"(e.g., ‘Early Golden’) to late October (e.g., ‘Mont-Royal’). However, "
+"(e.g., 'Early Golden') to late October (e.g., 'Mont-Royal'). However, "
 "most plum trees are ready for harvest in August."
 msgstr ""
-"À Montréal, la saison des prunes est longue : elle s’étend généralement "
-"de la mi-juillet (ex. : ‘Early Golden’) à la fin octobre (ex. : ‘Mont-"
-"Royal’). Toutefois, la majorité des pruniers sont prêts en août."
+"À Montréal, la saison des prunes est longue : elle s'étend généralement "
+"de la mi-juillet (ex. : 'Early Golden') à la fin octobre (ex. : 'Mont-"
+"Royal'). Toutefois, la majorité des pruniers sont prêts en août."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:273
 msgid ""
@@ -1123,12 +1123,12 @@ msgstr "Fruits présentant moisissures ou larves visibles"
 #: ../../docs/source/harvest-guide/how-to-harvest.md:322
 msgid "Plums are moderately fragile but become sensitive to crushing once ripe."
 msgstr ""
-"Les prunes sont modérément fragiles mais sensibles à l’écrasement une "
+"Les prunes sont modérément fragiles mais sensibles à l'écrasement une "
 "fois mûres."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:326
 msgid "Avoid piling; store in limited layers"
-msgstr "Éviter d’empiler les fruits et les entreposer en couches limitées"
+msgstr "Éviter d'empiler les fruits et les entreposer en couches limitées"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:327
 #: ../../docs/source/harvest-guide/how-to-harvest.md:408
@@ -1150,7 +1150,7 @@ msgstr "Fruits appréciés mais à durée de vie relativement courte."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:340
 msgid "Distribute them quickly while they are fresh."
-msgstr "Distribution rapide recommandée pendant qu’elles sont fraîches."
+msgstr "Distribution rapide recommandée pendant qu'elles sont fraîches."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:341
 msgid "They are well suited to group processing during peak production."
@@ -1176,7 +1176,7 @@ msgid ""
 msgstr ""
 "À Montréal, les poires sont généralement récoltées de la mi-août à la mi-"
 "octobre, selon les cultivars. Il existe beaucoup de variétés en milieu "
-"urbain. La maturité varie fortement selon les arbres et s’étale sur "
+"urbain. La maturité varie fortement selon les arbres et s'étale sur "
 "plusieurs semaines."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:354
@@ -1199,7 +1199,7 @@ msgstr "Couleur de base qui commence à jaunir ou virer (selon cultivar)."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:359
 msgid "The flesh is still firm, not soft on the tree."
-msgstr "Grain encore ferme (pas mou sur l’arbre)."
+msgstr "Grain encore ferme (pas mou sur l'arbre)."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:360
 msgid "The fruit has reached its full size."
@@ -1214,7 +1214,7 @@ msgid ""
 "Key field test: Lift the fruit slightly. If it detaches without force, it"
 " is ready."
 msgstr ""
-"Test terrain clé : soulever légèrement le fruit → s’il se détache sans "
+"Test terrain clé : soulever légèrement le fruit → s'il se détache sans "
 "forcer, il est prêt."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:368
@@ -1232,7 +1232,7 @@ msgid ""
 "Fruit does not ripen properly on the tree, so harvesting at the right "
 "time is important."
 msgstr ""
-"Les fruits ne mûrissent pas correctement sur l’arbre → importance du bon "
+"Les fruits ne mûrissent pas correctement sur l'arbre → importance du bon "
 "timing de récolte."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:371
@@ -1259,9 +1259,9 @@ msgid ""
 "not to pull the fruit, so you do not damage the spur."
 msgstr ""
 "Les poires peuvent être cueillies comme des pommes (voir la section ci-"
-"dessus) mais souvenez- vous qu’elles doivent être cueillies avant d’être "
-"complètement mûres, alors parfois les cueillir peut s’avérer un peu plus "
-"difficile. Pendant que vous cueillez les poires, redoublez d’attention à "
+"dessus) mais souvenez- vous qu'elles doivent être cueillies avant d'être "
+"complètement mûres, alors parfois les cueillir peut s'avérer un peu plus "
+"difficile. Pendant que vous cueillez les poires, redoublez d'attention à "
 "ne pas tirer le fruit afin de ne pas endommager la branche!"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:380
@@ -1292,9 +1292,9 @@ msgid ""
 "falling fruit in a tarp. In that case, the fruit is more likely to be "
 "damaged and may be better suited to processing."
 msgstr ""
-"Le secouage des branches n’est pas recommandé (chute + blessures + "
-"dégâts) sauf s’il est la seule moyenne de cueillir les fruits et que vous"
-" avez une manière sécuritaire d’attraper les fruits tombants dans une "
+"Le secouage des branches n'est pas recommandé (chute + blessures + "
+"dégâts) sauf s'il est la seule moyenne de cueillir les fruits et que vous"
+" avez une manière sécuritaire d'attraper les fruits tombants dans une "
 "bâche. Dans ce cas la les fruits risquent plus de s'abimer et d'être "
 "plutôt destinées à la transformation"
 
@@ -1312,7 +1312,7 @@ msgstr "Fruits propres, peau intacte"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:396
 msgid "Fruit that is soft on the tree (too far advanced)"
-msgstr "Fruits mous sur l’arbre (trop avancés)"
+msgstr "Fruits mous sur l'arbre (trop avancés)"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:397
 msgid "Fallen and damaged fruit"
@@ -1361,7 +1361,7 @@ msgid ""
 msgstr ""
 "Les poires mûrissent après la récolte (en quelques jours à température "
 "ambiante ou contrôlée). Leur texture se dégrade rapidement si elles "
-"mûrissent sur l’arbre."
+"mûrissent sur l'arbre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:415
 msgid ""
@@ -1408,7 +1408,7 @@ msgstr ""
 "La fenêtre optimale de récolte est souvent courte et peut varier selon "
 "les conditions météorologiques. Lors des périodes chaudes et sèches, les "
 "fruits peuvent mûrir très rapidement et même commencer à se dessécher sur"
-" l’arbre si la récolte tarde."
+" l'arbre si la récolte tarde."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:430
 msgid "Purple or dark violet fruit"
@@ -1435,8 +1435,8 @@ msgid ""
 "Since not all fruit on the same tree necessarily ripens at the same time,"
 " it can be helpful to make several passes during the harvest period."
 msgstr ""
-"Puisque tous les fruits d’un même arbre ne mûrissent pas nécessairement "
-"en même temps, il peut être avantageux d’effectuer plusieurs passages "
+"Puisque tous les fruits d'un même arbre ne mûrissent pas nécessairement "
+"en même temps, il peut être avantageux d'effectuer plusieurs passages "
 "durant la période de récolte."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:442
@@ -1446,9 +1446,9 @@ msgid ""
 "trained to have a single trunk). Fruit size, flavour, texture, and "
 "productivity can vary from one tree to another."
 msgstr ""
-"Il existe plusieurs espèces et variétés d’amélanchiers à Montréal. Ils "
+"Il existe plusieurs espèces et variétés d'amélanchiers à Montréal. Ils "
 "poussent généralement en forme d'arbrisseaux, arbustes, ou arbre "
-"drageonnant (parfois dressé pour avoir qu’un seul tronc). Les fruits "
+"drageonnant (parfois dressé pour avoir qu'un seul tronc). Les fruits "
 "peuvent varier en taille, en saveur, en texture et en productivité selon "
 "les arbres."
 
@@ -1461,7 +1461,7 @@ msgstr ""
 "Les amélanches sont particulièrement appréciées par les oiseaux, qui "
 "peuvent consommer une grande partie de la récolte en quelques jours "
 "seulement. Une surveillance régulière des arbres est donc recommandée à "
-"l’approche de la maturité."
+"l'approche de la maturité."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:446
 msgid "These small fruits are delicate and have a short shelf life after picking."
@@ -1472,7 +1472,7 @@ msgstr ""
 #: ../../docs/source/harvest-guide/how-to-harvest.md:449
 msgid "Pick serviceberries gently by hand to avoid crushing them."
 msgstr ""
-"Cueillir les amélanches délicatement à la main afin d’éviter de les "
+"Cueillir les amélanches délicatement à la main afin d'éviter de les "
 "écraser."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:450
@@ -1492,7 +1492,7 @@ msgid ""
 "When possible, make several successive harvests rather than one early "
 "harvest."
 msgstr ""
-"Lorsque possible, effectuer plusieurs récoltes successives plutôt qu’une "
+"Lorsque possible, effectuer plusieurs récoltes successives plutôt qu'une "
 "seule récolte hâtive."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:455
@@ -1502,7 +1502,7 @@ msgid ""
 "some of the harvest for wildlife."
 msgstr ""
 "Les amélanches constituent une source de nourriture importante pour "
-"plusieurs espèces d’oiseaux et de petits mammifères urbains. Il est "
+"plusieurs espèces d'oiseaux et de petits mammifères urbains. Il est "
 "recommandé de laisser une partie de la récolte à la faune lorsque les "
 "quantités le permettent."
 
@@ -1512,7 +1512,7 @@ msgid ""
 "from the tree."
 msgstr ""
 "Le besoin de tri est généralement faible lorsque les fruits sont cueillis"
-" directement sur l’arbre."
+" directement sur l'arbre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:461
 msgid "Ripe, clean, well-formed fruit"
@@ -1538,12 +1538,12 @@ msgstr "Fruits présentant des anomalies importantes"
 msgid "It is preferable to leave inedible fruit on the tree rather than pick it."
 msgstr ""
 "Il est préférable de laisser les fruits non comestibles directement sur "
-"l’arbre plutôt que de les récolter."
+"l'arbre plutôt que de les récolter."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:472
 msgid "Serviceberries are easily crushed and must be transported carefully."
 msgstr ""
-"Les amélanches s’écrasent facilement et doivent être transportées avec "
+"Les amélanches s'écrasent facilement et doivent être transportées avec "
 "précaution."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:474
@@ -1560,7 +1560,7 @@ msgstr "Après la récolte :"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:484
 msgid "Keep fruit in the shade as much as possible."
-msgstr "Garder les fruits à l’ombre autant que possible."
+msgstr "Garder les fruits à l'ombre autant que possible."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:485
 msgid "Refrigerate promptly."
@@ -1591,7 +1591,7 @@ msgid ""
 " fruit."
 msgstr ""
 "Une attention particulière doit être portée au conditionnement et au "
-"transport afin d’éviter l’écrasement des fruits."
+"transport afin d'éviter l'écrasement des fruits."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:494
 msgid "When possible, aim to distribute them within 24–48 hours of picking."
@@ -1609,7 +1609,7 @@ msgid ""
 "depending on the cultivar and exposure."
 msgstr ""
 "À Montréal, les raisins arrivent généralement à maturité entre la fin "
-"août et octobre, selon les cultivars et l’exposition."
+"août et octobre, selon les cultivars et l'exposition."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:502
 msgid ""
@@ -1705,7 +1705,7 @@ msgstr "Les grappes peuvent sécher ou se dégrader rapidement en fin de saison.
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:528
 msgid "By hand: Cut clusters using clean pruning shears or scissors."
-msgstr "À la main : Coupez les grappes à l’aide d’un sécateur ou de ciseaux."
+msgstr "À la main : Coupez les grappes à l'aide d'un sécateur ou de ciseaux."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:529
 msgid "Cut the entire cluster with clean scissors or pruning shears."
@@ -1713,11 +1713,11 @@ msgstr "Couper la grappe entière avec des ciseaux ou sécateur propre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:530
 msgid "Handle gently to avoid crushing the berries."
-msgstr "Manipuler délicatement pour éviter d’écraser les baies."
+msgstr "Manipuler délicatement pour éviter d'écraser les baies."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:531
 msgid "Do not pull on clusters, as this can damage the vine."
-msgstr "Éviter de tirer sur les grappes (risque d’endommager le plant)."
+msgstr "Éviter de tirer sur les grappes (risque d'endommager le plant)."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:532
 msgid ""
@@ -1769,7 +1769,7 @@ msgstr "Grappes partiellement sèches ou dégradées"
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:551
 msgid "Grapes are susceptible to crushing and rapid fermentation."
-msgstr "Les raisins sont sensibles à l’écrasement et à la fermentation rapide."
+msgstr "Les raisins sont sensibles à l'écrasement et à la fermentation rapide."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:554
 msgid "Small, rigid containers"
@@ -1801,7 +1801,7 @@ msgid ""
 msgstr ""
 "Au Santropol Roulant, tous les fruits sauf les pommes peuvent être mis "
 "dans le réfrigérateur dans le sous-sol. Les pommes peuvent être mises "
-"dans l’étagère des Fruits Défendus sauf si elles sont en danger de "
+"dans l'étagère des Fruits Défendus sauf si elles sont en danger de "
 "pourrir. Svp, ne déposez pas les conteneurs sur le sol du réfrigérateur."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:569
@@ -1815,10 +1815,10 @@ msgid ""
 "boxes used to sell clementines can also be used for this."
 msgstr ""
 "Les fruits « mous » (cerises, amélanches, prunes et raisins) doivent être"
-" entreposés à un endroit où ils ne sont pas écrasés par d’autres fruits "
+" entreposés à un endroit où ils ne sont pas écrasés par d'autres fruits "
 "plus lourds. Vous pouvez utiliser de petits sacs en essayant de ne pas "
 "remplir le sac en entier et de ne pas les entasser les uns sur les "
-"autres. Nous vous recommandons d’utiliser des contenants réutilisables en"
+"autres. Nous vous recommandons d'utiliser des contenants réutilisables en"
 " plastique (comme des emballages utilisés pour contenir divers légumes, "
 "barquettes de fraises, tomates, etc.) pour transporter et entreposer les "
 "fruits mous. Des cartons en bois utilisés habituellement pour les "
@@ -1833,13 +1833,13 @@ msgid ""
 "However, if they are kept at room temperature, they should not be packed "
 "too tightly."
 msgstr ""
-"Il convient d’entreposer les poires dans un espace dont la température "
+"Il convient d'entreposer les poires dans un espace dont la température "
 "avoisine les 0°C, sinon elles continueront à mûrir. Les poires "
 "entreposées à la température ambiante mûriront assez vite et pourront "
 "être mangées quelques jours après la cueillette. Si vous entreposez les "
-"poires non-mûres au froid, vous pouvez les mettre l’une par-dessus "
-"l’autre sans problème, par contre, si elles sont à la température de la "
-"salle, il ne faut pas qu’elles soient trop compactées."
+"poires non-mûres au froid, vous pouvez les mettre l'une par-dessus "
+"l'autre sans problème, par contre, si elles sont à la température de la "
+"salle, il ne faut pas qu'elles soient trop compactées."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:573
 msgid "In summary:"
@@ -1851,7 +1851,7 @@ msgid ""
 "harvests to avoid spreading tree diseases from one tree to another."
 msgstr ""
 "Toujours stériliser les outils de cueillette (perches, bacs, etc.) entre "
-"les cueillettes pour ne pas propager les maladies d’un arbre à l’autre."
+"les cueillettes pour ne pas propager les maladies d'un arbre à l'autre."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:575
 msgid ""
@@ -1884,7 +1884,7 @@ msgstr ""
 "hautes, dangereuses ou près des fils électriques, il faut toujours "
 "prioriser la sécurité des cueilleurs avant tout. Même si le ou la "
 "propriétaire vous demande de tout cueillir les fruits de son arbre, il "
-"est nécessaire que vous l’expliquez qu’on ne cueille que les fruits "
+"est nécessaire que vous l'expliquez qu'on ne cueille que les fruits "
 "accessibles en toute sécurité."
 
 #: ../../docs/source/harvest-guide/how-to-harvest.md:578

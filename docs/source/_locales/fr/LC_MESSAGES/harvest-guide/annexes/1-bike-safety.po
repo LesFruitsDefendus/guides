@@ -29,8 +29,8 @@ msgid ""
 " to the letter, but when pulling a trailer, you should be extremely "
 "prudent. Be more than vigilant!"
 msgstr ""
-"On sait bien qu’à Montréal les cyclistes ne suivent pas toujours le Code "
-"de la route à la lettre, mais avec une remorque à l’arrière, il faut être"
+"On sait bien qu'à Montréal les cyclistes ne suivent pas toujours le Code "
+"de la route à la lettre, mais avec une remorque à l'arrière, il faut être"
 " extrêmement prudent.e. Soyez plus que vigilant.e!"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:6
@@ -40,7 +40,7 @@ msgid ""
 "[here](https://www.velo.qc.ca/en/toolkitssss/greater-montreal-bikeway-"
 "map/)"
 msgstr ""
-"Planifiez votre route d’avance en utilisant des cartes pour cyclistes "
+"Planifiez votre route d'avance en utilisant des cartes pour cyclistes "
 "disponible dans le cartable des chef.fe.s de cueillette ou en ligne "
 "[ici](https://www.velo.qc.ca/boite-a-outils/carte-des-voies-cyclables-du-grand-montreal/)"
 
@@ -82,11 +82,11 @@ msgstr "Utilisez votre sonnette"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:15
 msgid "Do not forget to lock your bike"
-msgstr "N’oubliez pas d’attacher votre cadenas"
+msgstr "N'oubliez pas d'attacher votre cadenas"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:16
 msgid "Turn on your lights when necessary (nightfall, rain)"
-msgstr "Allumez vos lumières lorsque c’est nécessaire (tombée de la nuit, pluie)"
+msgstr "Allumez vos lumières lorsque c'est nécessaire (tombée de la nuit, pluie)"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:18
 msgid "(TODO: INSERT PHOTO, bike hitch)"
@@ -102,11 +102,11 @@ msgid ""
 " Défendus bike then begin at step 2."
 msgstr ""
 "Si vous utilisez votre propre vélo, suivez les étapes 1 et 2. Si vous "
-"utilisez le vélo des Fruits défendus, suivez l’étape 2."
+"utilisez le vélo des Fruits défendus, suivez l'étape 2."
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:24
 msgid "**1. Attach the hitch to your bike:**"
-msgstr "**1. Attachez le crochet d’attelage à votre vélo:**"
+msgstr "**1. Attachez le crochet d'attelage à votre vélo:**"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:25
 msgid ""
@@ -125,7 +125,7 @@ msgid ""
 "Set the hitch on the protective hose on the chainstay near the junction "
 "of the seatstay and chainstay (Fig. 2)."
 msgstr ""
-"Mettez l’attelage sur le tuyau sur le côté de la base près de la couronne"
+"Mettez l'attelage sur le tuyau sur le côté de la base près de la couronne"
 " (Fig. 2)."
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:30
@@ -135,8 +135,8 @@ msgid ""
 "Put the remaining band clamp around both the vertical rod and seatstay. "
 "Tighten all band clamps securely."
 msgstr ""
-"Enroulez le ruban autour de l’angle et de la base tel que l’angle point "
-"vers le haut et vers l’intérieur (Fig. 3). Serrez légèrement. Mettez-la "
+"Enroulez le ruban autour de l'angle et de la base tel que l'angle point "
+"vers le haut et vers l'intérieur (Fig. 3). Serrez légèrement. Mettez-la "
 "autour de la tige verticale et des sièges. Serrez fermement toutes les "
 "pinces de bande (« band clamps »)."
 
@@ -146,7 +146,7 @@ msgstr "(TODO : INSERT FIG 1-5)"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:34
 msgid "**2. Attach the trailer to the tow hook:**"
-msgstr "**2. Attachez la remorque au crochet d’attelage:**"
+msgstr "**2. Attachez la remorque au crochet d'attelage:**"
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:36
 msgid ""
@@ -156,13 +156,13 @@ msgid ""
 "solid part of the towbar and stretch the clasp so it goes around the "
 "bottom end of the pin (Fig.5.)."
 msgstr ""
-"Placez les bagues de la barre d’attelage (« towbar bushings ») des deux "
-"côtés de la bille de l’extrémité de la tige (« rod end »). Alignez les "
-"trous de sorte que l’attelage (« hitchpin ») puisse rentrer à travers les"
-" douilles et l’extrémité de la tige (Fig. 4). Prenez le clip de l’attelle"
+"Placez les bagues de la barre d'attelage (« towbar bushings ») des deux "
+"côtés de la bille de l'extrémité de la tige (« rod end »). Alignez les "
+"trous de sorte que l'attelage (« hitchpin ») puisse rentrer à travers les"
+" douilles et l'extrémité de la tige (Fig. 4). Prenez le clip de l'attelle"
 " (« hitchpin clasp ») et faites-le pivoter derrière la partie solide de "
-"l’attelage et étirez le fermoir de sorte qu’il se déplace autour de "
-"l’extrémité inférieure de la broche (Fig. 5)."
+"l'attelage et étirez le fermoir de sorte qu'il se déplace autour de "
+"l'extrémité inférieure de la broche (Fig. 5)."
 
 #: ../../docs/source/harvest-guide/annexes/1-bike-safety.md:40
 msgid "You are now ready to use your trailer."

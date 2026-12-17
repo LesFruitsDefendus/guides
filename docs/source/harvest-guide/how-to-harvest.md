@@ -12,7 +12,7 @@ Follow these **general harvesting tips** to ensure the protection of the tree an
 - Never pull fruit downward. It is always better to lift or twist it to detach it from the branch. When fruit is ready, a natural break occurs at the abscission zone—the specialized area between the fruit and the branch that allows the tree to shed fruit.
 - Do not do anything which damages the bark of the tree. It is its circulatory system!
 - For more information about fruiting structures, see [this reference.](https://www.pomologie.fr/elements-vegetaux-des-fruitiers-identifier-pour-mieux-tailler-3/)
-- Avoid cutting, damaging, or removing branches, especially in summer. Even if the owner asks you to do so, be aware that this is harmful to the tree at this time of year because it can invite disease. Pruning must be done at the right point in the tree’s growth cycle.
+- Avoid cutting, damaging, or removing branches, especially in summer. Even if the owner asks you to do so, be aware that this is harmful to the tree at this time of year because it can invite disease. Pruning must be done at the right point in the tree's growth cycle.
 - When using a picking bucket, hang it around your neck. Do not fill it completely, or some fruit may be crushed and other fruit may fall out.
 - When using any kind of tools, especially those that come in direct contact with branches, ALWAYS sterilise your tools between harvests (at the end of the harvest, or before moving on to the next property) in order to ensure that there is no risk of spreading bacterial or fungal infections between the trees in our network.
 
@@ -268,7 +268,7 @@ Large harvests are especially suitable for group processing (jams, jellies, and 
 
 #### Harvest period
 
-In Montréal, the plum season is long, generally running from mid-July (e.g., ‘Early Golden’) to late October (e.g., ‘Mont-Royal’). However, most plum trees are ready for harvest in August.
+In Montréal, the plum season is long, generally running from mid-July (e.g., 'Early Golden') to late October (e.g., 'Mont-Royal'). However, most plum trees are ready for harvest in August.
 
 Ripening progresses differently depending on the cultivar and site. Some trees may therefore be ready for harvest over several weeks, with different peak periods for different varieties.
 

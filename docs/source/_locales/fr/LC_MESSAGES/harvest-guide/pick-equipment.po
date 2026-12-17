@@ -21,7 +21,7 @@ msgstr ""
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:1
 msgid "Retrieve equipment and bring it to the pick site"
-msgstr "Aller chercher l’équipement et le transporter sur le lieu de la récolte"
+msgstr "Aller chercher l'équipement et le transporter sur le lieu de la récolte"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:3
 msgid ""
@@ -32,10 +32,10 @@ msgid ""
 "same equipment at the same time."
 msgstr ""
 "Le jour de la cueillette, votre première étape consiste à aller récupérer"
-" le matériel de cueillette à un des points d’équipement que vous avez au "
+" le matériel de cueillette à un des points d'équipement que vous avez au "
 "préalable choisi. Vous devriez avoir indiqué sur Saskatoon quel point "
-"d’équipement vous avez choisi afin de vous assurer qu’aucun.e autre "
-"chef.fe de cueillette n’ait prévu d’emprunter le même équipement au même "
+"d'équipement vous avez choisi afin de vous assurer qu'aucun.e autre "
+"chef.fe de cueillette n'ait prévu d'emprunter le même équipement au même "
 "moment."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:5
@@ -46,10 +46,10 @@ msgid ""
 "Annex B. Since it contains private information, this annex is not "
 "available to the public. It can be found in Saskatoon."
 msgstr ""
-"Veuillez s’il vous plaît consulter l’Annexe B pour trouver une liste de "
-"nos points d’équipement cette saison. De plus, il y a des instructions à "
+"Veuillez s'il vous plaît consulter l'Annexe B pour trouver une liste de "
+"nos points d'équipement cette saison. De plus, il y a des instructions à "
 "suivre pour récupérer les équipements selon chaque point qui se trouvent "
-"aussi dans l’Annexe B."
+"aussi dans l'Annexe B."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:7
 msgid ""
@@ -57,12 +57,12 @@ msgid ""
 "order to verify that you have all the equipment you need."
 msgstr ""
 "Vous pourrez imprimer une copie de la liste du matériel (ci-dessous) à "
-"avoir avant chaque cueillette afin de vous assurer que vous n’oublierez "
+"avoir avant chaque cueillette afin de vous assurer que vous n'oublierez "
 "rien de nécessaire."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:9
 msgid "Equipment to bring to a harvest"
-msgstr "Équipements et outils à amener lors d’une récolte"
+msgstr "Équipements et outils à amener lors d'une récolte"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:11
 msgid "Les Fruits Défendus Bike"
@@ -100,7 +100,7 @@ msgstr "Des stylos"
 msgid "Bike Hitch (if not using Fruits Défendus' bike)"
 msgstr ""
 "Le « hitch » pour attacher la remorque à votre propre vélo si vous "
-"n’utilisez pas\n"
+"n'utilisez pas\n"
 "le vélo des Fruits défendus"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:19
@@ -149,12 +149,12 @@ msgid ""
 "to keep hands free)"
 msgstr ""
 "Les seaux de cueillette en plastiques avec les lanières (pour les "
-"accrocher autour du coup des cueilleurs afin d’avoir les mains libres "
+"accrocher autour du coup des cueilleurs afin d'avoir les mains libres "
 "pendant que vous cueillez)"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:28
 msgid "\"Les Fruits Défendus\" folding sidewalk sign"
-msgstr "Un panneau pliant “Les Fruits Défendus” à placer le long du trottoir"
+msgstr "Un panneau pliant "Les Fruits Défendus" à placer le long du trottoir"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:29
 msgid ""
@@ -196,7 +196,7 @@ msgid ""
 "using it), and you've successfully attached the trailer to your bike, "
 "you're ready to take off to the pick site."
 msgstr ""
-"Une fois l’équipement dans la remorque, il ne vous reste plus qu’à "
+"Une fois l'équipement dans la remorque, il ne vous reste plus qu'à "
 "enfourcher le vélo et à partir à la rencontre de votre arbre fruitier!"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:39
@@ -208,7 +208,7 @@ msgid ""
 "Plan your route in advance, and allow yourself extra time to arrive; you "
 "never know what could happen along the way."
 msgstr ""
-"Planifiez votre itinéraire à l’avance et prévoyez toujours plus de temps "
+"Planifiez votre itinéraire à l'avance et prévoyez toujours plus de temps "
 "pour faire face aux imprévus."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:43
@@ -219,10 +219,10 @@ msgid ""
 " pick, it is very important that you arrive before the volunteer pickers."
 msgstr ""
 "Prévoyez être sur le site de la cueillette 15 à 20 minutes en avance pour"
-" vous donner le temps de préparer l’endroit et pour être sur place avant "
+" vous donner le temps de préparer l'endroit et pour être sur place avant "
 "tout le monde. Vous êtes le/la superviseur.e de la cueillette, il est "
 "indispensable pour les propriétaires comme pour les autres cueilleurs.ses"
-" qu’aucun.e autre bénévole n’arrive sur place avant vous."
+" qu'aucun.e autre bénévole n'arrive sur place avant vous."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:45
 msgid ""
@@ -234,7 +234,7 @@ msgstr ""
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:47
 msgid "Tips on biking with a bike trailer"
-msgstr "Astuces concernant l’utilisation de la remorque à vélo"
+msgstr "Astuces concernant l'utilisation de la remorque à vélo"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:49
 #, python-brace-format
@@ -244,7 +244,7 @@ msgid ""
 "{ref}`Annex 1 <annex-1>` for visual reference)."
 msgstr ""
 "Assurez-vous que le goujon (pin) soit bien attaché, et que le crochet "
-"d’attelage (hitch) soit bien enclenché (voir {ref}`Annex 1 <annex-1>` "
+"d'attelage (hitch) soit bien enclenché (voir {ref}`Annex 1 <annex-1>` "
 "pour un exemple visuel)."
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:51
@@ -254,10 +254,10 @@ msgid ""
 "a bike alone! Also take into consideration how much time it will take you"
 " to stop with this behind you."
 msgstr ""
-"Soyez plus prudent.e que d’habitude. Reconnaissez vos limites : quelle "
+"Soyez plus prudent.e que d'habitude. Reconnaissez vos limites : quelle "
 "est la largeur de la remorque ? Combien de temps me faut-il pour "
-"m’arrêter ? Équipé.e de la remorque, vous êtes beaucoup plus large qu’un "
-"simple vélo. N’ayez pas peur de prendre de la place!"
+"m'arrêter ? Équipé.e de la remorque, vous êtes beaucoup plus large qu'un "
+"simple vélo. N'ayez pas peur de prendre de la place!"
 
 #: ../../docs/source/harvest-guide/pick-equipment.md:53
 msgid ""
