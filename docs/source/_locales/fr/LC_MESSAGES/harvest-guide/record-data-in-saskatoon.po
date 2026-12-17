@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Les Fruits Défendus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 23:46-0400\n"
+"POT-Creation-Date: 2026-12-17 13:44-0500\n"
 "PO-Revision-Date: 2022-06-06 14:43-0400\n"
 "Last-Translator: \n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:1
 msgid "Record your pick data in Saskatoon"
@@ -96,7 +96,7 @@ msgstr ""
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:15
 msgid ""
 "Log in to Saskatoon at "
-"[http://saskatoon.lesfruitsdefendus.org/](http://saskatoon.lesfruitsdefendus.org/)"
+"[https://montreal.lesfruitsdefendus.org/](https://montreal.lesfruitsdefendus.org/)"
 msgstr ""
 "Connectez-vous à Saskatoon au lien suivant : "
 "[http://saskatoon.lesfruitsdefendus.org/](http://saskatoon.lesfruitsdefendus.org/)"
@@ -116,6 +116,7 @@ msgstr ""
 " la page des récoltes, consultez svp le guide de pré-cueillette."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:17
+#, python-brace-format
 msgid ""
 "Scroll down to the section near the bottom of the Harvest page called "
 "\"Distribution of fruit\". Click on the \"+\" button at the upper right "
@@ -186,7 +187,6 @@ msgstr ""
 "nécessaire), vous-mêmes et les bénévoles qui ont participé."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:48
-#, fuzzy, python-brace-format
 msgid ""
 "Once you have completed all of these entries, the total weight shown at "
 "the bottom of the \"Distribution of fruit\" section should correspond to "
@@ -195,7 +195,8 @@ msgid ""
 msgstr ""
 "Une fois que vous avez fini cette étape, le poids total de votre "
 "cueillette pourra se voir en bas de la section “distribution de fruits” "
-"et correspondra au poids total que vous avez cueilli. ({ref}`Fig 05 <fig-05>`)."
+"et correspondra au poids total que vous avez cueilli. ({ref}`Fig 05 "
+"<fig-05>`)."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:50
 msgid "Total balance"
@@ -206,7 +207,6 @@ msgid "Figure 05: Total balances"
 msgstr "Figure 05: Total de la récolte"
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:61
-#, fuzzy, python-brace-format
 msgid ""
 "Next, please update information about volunteer picker attendance and add"
 " any comments about the harvest or the property that may be useful for "
@@ -231,7 +231,6 @@ msgid "Figure 06: Manager pick leader requests"
 msgstr "Figure 06: Gestion des demandes de cueilleur.euse.s"
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:74
-#, fuzzy, python-brace-format
 msgid ""
 "Under the section labelled, \"Manage request\", please click on the "
 "bubble which corresponds to that picker's participation. If you have "
@@ -242,13 +241,13 @@ msgid ""
 "in your comments, however."
 msgstr ""
 "Sous la section “Gérer la demande,” cochez le cercle qui correspond à la "
-"participation effective du cueilleur bénévole. Si "
-"vous avez des commentaires utiles pour des futures cueillettes, vous "
-"pouvez les ajouter dans l’espace de commentaire en- dessous [par exemple "
-"“Elle avait beaucoup d’énergie et elle a beaucoup aidé” or “Le cueilleur "
-"ne s’est jamais présenté à la cueillette et ne m’a pas contacté avant ou "
-"après la cueillette pour me tenir au courant”] ({ref}`Fig 07 <fig-07>`). Nous"
-" vous demandons svp de faire des commentaires constructifs pour tous."
+"participation effective du cueilleur bénévole. Si vous avez des "
+"commentaires utiles pour des futures cueillettes, vous pouvez les ajouter"
+" dans l’espace de commentaire en- dessous [par exemple “Elle avait "
+"beaucoup d’énergie et elle a beaucoup aidé” or “Le cueilleur ne s’est "
+"jamais présenté à la cueillette et ne m’a pas contacté avant ou après la "
+"cueillette pour me tenir au courant”] ({ref}`Fig 07 <fig-07>`). Nous vous"
+" demandons svp de faire des commentaires constructifs pour tous."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:76
 msgid "Adding a note to a picker participation"
@@ -267,16 +266,15 @@ msgstr ""
 " vos données dans Saskatoon et pour retourner à la page de la récolte."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:89
-#, fuzzy, python-brace-format
 msgid ""
 "Now, for the last step, you are ready to change the status of the Harvest"
-" 12. In the upper-right corner of the Harvest page, click on the yellow-"
-"orange button named \"Edit Harvest\" ({ref}`Fig 08 <fig-08>`)."
+" 12. In the upper-right corner of the Harvest page, click on the blue "
+"button named \"Edit Harvest\" ({ref}`Fig 08 <fig-08>`)."
 msgstr ""
 "Maintenant, la dernière étape consiste à changer une dernière fois le "
 "statut de votre récolte. Sur le coin en haut à droite de la page de la "
-"cueillette, cliquez sur le bouton jaune orangé \"modifier récolte\""
-" ({ref}`Fig 08 <fig-08>`)."
+"cueillette, cliquez sur le bouton jaune orangé \"modifier récolte\" "
+"({ref}`Fig 08 <fig-08>`)."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:92
 msgid "Edit harvest"
@@ -287,7 +285,6 @@ msgid "Figure 08: Edit harvest"
 msgstr "Figure 08: Éditer la récolte"
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:103
-#, fuzzy, python-brace-format
 msgid ""
 "In the drop-down menu under \"Harvest Status\", change the status to "
 "\"Succeeded\" ({ref}`Fig 09 <fig-09>`)."
@@ -332,7 +329,6 @@ msgstr ""
 "retourner sur la page de la récolte."
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:119
-#, fuzzy, python-brace-format
 msgid ""
 "Back on the Harvests page, be sure to add any pertinent details about the"
 " fruit harvesting event under the Comments section by clicking on the "
@@ -351,7 +347,6 @@ msgid "Figure 10: Add comment"
 msgstr "Figure 10: Ajouter un commentaire"
 
 #: ../../docs/source/harvest-guide/record-data-in-saskatoon.md:132
-#, fuzzy, python-brace-format
 msgid ""
 "Type your comments in the box and click on the blue \"Save\" button "
 "({ref}`Fig 11 <fig-11>`)."
@@ -372,10 +367,10 @@ msgid ""
 "If you have useful information to add or update about the property or the"
 " tree/vine itself (information that isn't likely to change too much from "
 "one year to the next), you can add it to Saskatoon by opening the "
-"Property page, and clicking on the yellow-orange \"Edit Property\" "
-"button. Any comments about the property or the tree/vine may be added in "
-"the \"Additional information\" section. [Refer to Fig. 16. & Fig. 17. in "
-"the Pre-Pick guide.]"
+"Property page, and clicking on the blue \"Edit Property\" button. Any "
+"comments about the property or the tree/vine may be added in the "
+"\"Additional information\" section. [Refer to Fig. 16. & Fig. 17. in the "
+"Pre-Pick guide.]"
 msgstr ""
 "Si vous avez des informations utiles à propos de la propriété, de l’arbre"
 " (des informations qui ne sont pas amener à trop changer d’une année à "

@@ -159,7 +159,7 @@ Recommended:
 - Very shallow layers of fruit
 - Prompt refrigeration after picking
 
-**Avoid:**
+**Avoid**
 - Soft bags
 - Piling fruit
 - Prolonged exposure to heat
